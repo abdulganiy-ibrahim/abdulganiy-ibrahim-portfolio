@@ -15,16 +15,16 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "Abdulganiy Ibrahim | Full Stack Developer (React, Node.js)",
-  description: "Full stack developer building backend systems with React, Next.js, TypeScript, and Node.js. Experienced in PostgreSQL, Supabase, and secure multi tenant architecture with Row Level Security.",
+  title: "Abdulganiy Ibrahim | .NET Full Stack Developer (C#, ASP.NET Core)",
+  description: ".NET full stack developer building with C# and ASP.NET Core, plus Next.js and Express.js. Experienced in PostgreSQL and secure multi tenant architecture.",
   openGraph: {
-    title: "Abdulganiy Ibrahim | Full Stack Developer",
-    description: "Building backend systems with React, Next.js, Node.js, and PostgreSQL. See projects with multi tenant architecture and Row Level Security.",
-    url: "https://abdulganiy-ibrahim-dev.vercel.app",
+    title: "Abdulganiy Ibrahim | .NET Full Stack Developer",
+    description: "Building with C# and ASP.NET Core, backed by Next.js and Express.js. See projects with PostgreSQL, multi tenant architecture, and Row Level Security.",
+    url: "https://abdulganiyibrahimdev.vercel.app",
     siteName: "Abdulganiy Ibrahim",
     images: [
       {
-        url: "https://abdulganiy-ibrahim-dev.vercel.app/og-image.png",
+        url: "https://abdulganiyibrahimdev.vercel.app/og-image.png",
         width: 1200,
         height: 630,
       },
@@ -33,9 +33,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Abdulganiy Ibrahim | Full Stack Developer",
-    description: "Building backend systems with React, Next.js, Node.js, and PostgreSQL.",
-    images: ["https://abdulganiy-ibrahim-dev.vercel.app/og-image.png"],
+    title: "Abdulganiy Ibrahim | .NET Full Stack Developer",
+    description: "Building with C# and ASP.NET Core, backed by Next.js and Express.js.",
+    images: ["https://abdulganiyibrahimdev.vercel.app/og-image.png"],
   },
 };
 
