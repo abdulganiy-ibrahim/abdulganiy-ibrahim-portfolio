@@ -1,4 +1,4 @@
-import { skills } from "@/lib/data";
+import { skills } from "@/lib/data/technologies";
 
 type TechnologyCardProps = {
   category: string;

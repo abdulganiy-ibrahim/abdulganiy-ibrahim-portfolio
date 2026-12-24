@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { journeyCardText as cardText } from "@/lib/data";
+import { journeyCardText as cardText } from "@/lib/data/journey";
 
 const MARQUEE_DURATION = 30;
 

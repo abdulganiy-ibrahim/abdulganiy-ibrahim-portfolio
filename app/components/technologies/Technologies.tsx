@@ -44,7 +44,7 @@ export default function Technologies() {
     >
       <motion.div variants={item} className="flex flex-col items-center justify-center">
         <h1 className="text-sm text-primary font-semibold">Skill & Technologies</h1>
-        <p className="text-base font-semibold">Technogies I work with</p>
+        <p className="text-base font-semibold">Technologies I work with</p>
       </motion.div>
 
       <motion.div variants={item} className="mt-6 flex flex-wrap items-center justify-center gap-3">
