@@ -2,6 +2,7 @@ export type EmploymentType =
   | "Full-time"
   | "Part-time"
   | "Freelance"
+  | "Remote"
   | "Internship"
   | "Contract"
   | "Personal Project";
